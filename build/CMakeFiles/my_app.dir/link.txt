@@ -1,1 +1,1 @@
-/usr/bin/c++     CMakeFiles/my_app.dir/main.cpp.o CMakeFiles/my_app.dir/src/order.cpp.o CMakeFiles/my_app.dir/src/orderBook.cpp.o CMakeFiles/my_app.dir/src/stock.cpp.o CMakeFiles/my_app.dir/src/trader.cpp.o  -o my_app  -lpthread 
+/usr/bin/c++ -fsanitize=address -g -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/my_app.dir/main.cpp.o CMakeFiles/my_app.dir/src/order.cpp.o CMakeFiles/my_app.dir/src/orderBook.cpp.o CMakeFiles/my_app.dir/src/stock.cpp.o CMakeFiles/my_app.dir/src/trader.cpp.o -o my_app  -lpthread

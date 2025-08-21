@@ -1,6 +1,8 @@
 # StockTradingSystem
 
 ## Overview
+Author : Konduri Jeevan Varma
+Github : https://github.com/muzanzackson/Trading_Simulator.git
 The Stock Trading System is a C++ application that simulates a stock trading environment. It allows multiple traders to buy and sell stocks and maintains an order book for processing these orders. This README provides an overview of the project, its design, and instructions for running the application.
 
 ## Project Structure
@@ -39,7 +41,7 @@ To run the Stock Trading System application, follow these steps:
 1. Clone repository.
    
    ```bash
-   git clone https://github.com/NalbandyanElmira/StockTradingSystem
+   git clone 
    ```
 
    ```bash
